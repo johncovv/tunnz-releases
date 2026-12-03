@@ -1,0 +1,37 @@
+name: An idea
+description: Suggest a feature or an improvement for Tunnz.
+title: "[Idea]: "
+labels: ["idea"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Ideas are read, even when they can't all be built. Please keep playlist URLs, server addresses and
+        credentials out of this page — it is public.
+  - type: textarea
+    id: problem
+    attributes:
+      label: What would you like to do?
+      description: Describe the situation and what gets in your way today.
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: Your idea
+      description: How could Tunnz make it easier?
+    validations:
+      required: true
+  - type: dropdown
+    id: platform
+    attributes:
+      label: Where would you use it?
+      multiple: true
+      options:
+        - macOS
+        - Windows
+        - Linux
+        - Android (phone or tablet)
+        - Android TV / Google TV
+        - iPhone / iPad
+        - Everywhere
